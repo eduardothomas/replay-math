@@ -1,6 +1,6 @@
-# replay-math
+# replay-math: deterministic math for JavaScript games
 
-`Math.sin(x)` doesn't have to give the same number in Chrome and in Safari. This library does.
+`Math.sin` can give different results in Chrome and in Safari. This library gives the same one in both.
 
 ![Two double pendulums start in the same place, one per browser engine. With Math.sin they are together at 25 seconds and apart at 30. With replay-math they never separate.](docs/pendulums.svg)
 
